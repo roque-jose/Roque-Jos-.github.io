@@ -1,0 +1,130 @@
+ 
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom right, #0265c9, #c20a0a);
+      color: #333;
+    }
+
+    .login-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      width: 300px;
+      text-align: center;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      cursor: pointer;
+      background-color: #28a745;
+      color: white;
+      font-weight: bold;
+    }
+
+    .login-box hr {
+      margin: 20px 0;
+      border: none;
+      border-top: 1px solid #cccccc;
+    }
+
+    .store {
+      display: none;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: white;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .product {
+      background: #e2fbe3;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 200px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+    }
+
+    .product button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .cart {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 5px;
+    }
+
+    .cart ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .cart li {
+      border-bottom: 1px solid #ddd;
+      padding: 8px 0;
+    }
+
+    .cart button {
+      background: red;
+      color: white;
+      border: none;
+      margin-left: 10px;
+      padding: 4px 8px;
+      cursor: pointer;
+    }
+
+    .total {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .logout-btn {
+      display: block;
+      margin: 20px auto 0;
+      padding: 10px;
+      background: #dc3545;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de Pulseras</title>
+ <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+
+<!-- LOGIN + REGISTRO -->
+<div class="login-container" id="loginPage">
+  <div class="login-box">
+    <h2>Iniciar Sesión</h2>
+    <input type="text" id="usuario" placeholder="Usuario">
+    <input type="password" id="clave" placeholder="Contraseña">
+    <button onclick="iniciarSesion()">Entrar</button>
+
+    <hr>
+    <button onclick="mostrarRegistro()" style="background-color: #007bff;">¿No tienes cuenta? Registrarse</button>
+
+    <div id="registroForm" style="display: none; margin-top: 15px;">
+      <input type="text" id="nuevoUsuario" placeholder="Nuevo usuario">
+      <input type="password" id="nuevaClave" placeholder="Nueva contraseña">
+      <button onclick="registrarUsuario()">Registrarse</button>
+    </div>
+  </div>
+</div>
+
+<!-- TIENDA -->
+<div class="store" id="storePage">
+  <h1>Tienda de Pulseras</h1>
+
+  <div class="products" id="productsContainer"></div>
+
+  <div class="cart">
+    <h2>Carrito de Compras</h2>
+    <ul id="cartList"></ul>
+    <p class="total">Total: $<span id="total">0.00</span></p>
+    <button onclick="comprarCarrito()" style="background: green; color: white; padding: 10px; border: none; margin-top: 10px; width: 100%; cursor: pointer;">Comprar</button>
+    <button onclick="cerrarSesion()" class="logout-btn">Cerrar sesión</button>
+  </div>
+</div>
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
